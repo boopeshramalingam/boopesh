@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Web Page</title>
+</head>
+<body>
+    <h1>Welcome to HTML</h1>
+    <h2>My College</h2>
+
+    <p>This is my first HTML program.</p>
+
+    <b>Hello Students!</b>
+    <br>
+
+    <i>Learn HTML Easily</i>
+    <br>
+
+    <a href="https://www.google.com">Visit Google</a>
+</body>
+</html>
